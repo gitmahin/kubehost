@@ -1,8 +1,44 @@
+<div align="center">
+
+
+<a href="https://github.com/gitmahin/kubehost">
+  <img src="./kubernetes.svg" alt="KubeHost logo" width="200">
+</a>
+
 # KubeHost
 
 **A deployment platform for your apps - like a cloud provider, but self-hosted.**
 
-Just provide your Docker image - kubehost handles networking, load balancing and HA complexities behind the scenes.
+[![Stars](https://img.shields.io/github/stars/gitmahin/kubehost?style=for-the-badge&logo=github&color=yellow)](https://github.com/gitmahin/kubehost/stargazers)
+[![Forks](https://img.shields.io/github/forks/gitmahin/kubehost?style=for-the-badge&logo=github&color=blue)](https://github.com/gitmahin/kubehost/network/members)
+[![License](https://img.shields.io/github/license/gitmahin/kubehost?style=for-the-badge&color=green)](https://github.com/gitmahin/kubehost/blob/main/LICENSE)
+[![Kubernetes](https://img.shields.io/badge/Built%20on-Kubernetes-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io)
+
+[![Issues](https://img.shields.io/github/issues/gitmahin/kubehost?style=flat-square)](https://github.com/gitmahin/kubehost/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/gitmahin/kubehost?style=flat-square)](https://github.com/gitmahin/kubehost/pulls)
+[![Last Commit](https://img.shields.io/github/last-commit/gitmahin/kubehost?style=flat-square)](https://github.com/gitmahin/kubehost/commits)
+[![Docker](https://img.shields.io/badge/Docker-required-2496ed?style=flat-square&logo=docker&logoColor=white)](https://docs.docker.com/engine/install/)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-tested-e95420?style=flat-square&logo=ubuntu&logoColor=white)](https://ubuntu.com)
+
+<br />
+
+[**Quick Start**](#quick-start) &nbsp;•&nbsp;
+[**How it works**](#how-it-works) &nbsp;•&nbsp;
+[**Requirements**](#requirements) &nbsp;•&nbsp;
+
+<br />
+
+<a href="https://github.com/gitmahin/kubehost/stargazers"><img src="https://img.shields.io/badge/%E2%AD%90_Star_this_repo-yellow?style=for-the-badge" alt="Star this repo" /></a>
+<a href="https://github.com/gitmahin/kubehost/fork"><img src="https://img.shields.io/badge/%F0%9F%8D%B4_Fork-blue?style=for-the-badge" alt="Fork" /></a>
+
+</div>
+
+---
+
+
+
+## Just provide your Docker image
+Kubehost handles networking, load balancing and HA complexities behind the scenes.
 
 [Show me how to deploy my cloud infrastructure and applications](#quick-start)
 
